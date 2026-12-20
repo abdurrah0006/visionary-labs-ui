@@ -1,118 +1,52 @@
-# Visionary Labs – Creative Agency Landing Page
+# Visionary Labs UI
 
-## Overview
+Visionary Labs is a responsive creative agency concept with separate desktop and mobile layouts.
 
-Visionary Labs is a modern landing page concept designed for a fictional creative agency that specializes in UI/UX Design, Branding, Product Design, and Web Experiences.
+Created as a Syntecxhub UI/UX design project.
 
-This project was created as part of a UI/UX Design Internship assignment and focuses on creating a clean, responsive, and conversion-oriented user experience.
+[Live showcase](https://abdurrah0006.github.io/visionary-labs-ui/) · [Case study](https://abdurrah0006.github.io/#/projects/visionary-labs-ui)
 
----
+![Visionary Labs UI preview](screenshots/cover.webp)
 
-## Project Goals
+## What it does
 
-- Create a visually engaging landing page
-- Establish a strong visual hierarchy
-- Improve user trust and engagement
-- Drive users toward booking a consultation
-- Demonstrate professional UI/UX design principles
+The layout gives each service and project room to stand on its own, then leads visitors toward an enquiry.
 
----
-
-## Target Audience
-
-- Startups
-- Small Businesses
-- Entrepreneurs
-- Product Teams
-- Founders
-
----
-
-## Features
-
-### Hero Section
-
-- Strong value proposition
-- Primary and secondary CTAs
-- Visual project showcase
-
-### Services Section
-
-- UI/UX Design
-- Branding
-- Web Design
-- Product Strategy
-
-### Portfolio Showcase
-
-- Featured case studies
-- Project previews
-- Service highlights
-
-### Process Section
-
-- Research
-- Strategy
-- Design
-- Launch
-
-### Responsive Design
-
-- Desktop
-- Mobile
-
----
-
-## UX Considerations
-
-- Clear navigation
-- Consistent spacing system
-- Accessibility-focused design
+- Desktop and mobile layouts
+- Agency services
+- Project work
 - Reusable components
-- Auto Layout implementation
-- Mobile responsiveness
 
----
+## Technology
 
-## Components Created
+`Figma` · `Auto Layout` · `Components`
 
-- Navigation Bar
-- Buttons
-- Service Cards
-- Portfolio Cards
-- CTA Sections
-- Footer
+I used Auto Layout and shared Figma components to keep spacing, type and controls aligned across both versions.
 
----
+## Run locally
 
-## Prototype
+From the repository root, serve the site with Python 3.
 
-Interactive prototype created in Figma demonstrating the complete consultation booking flow.
+```sh
+python -m http.server 5500 --directory "showcase"
+```
 
----
+Open [localhost:5500](http://localhost:5500/) in a browser.
 
-## Tools Used
+Open the original Figma file in Figma to inspect the design. The [presentation PDF](Visionary%20Labs.pdf) and exported screens are available in the repository. The web gallery displays the design and does not process real transactions.
 
-- Figma
-- Auto Layout
-- Components
-- Interactive Prototyping
+## Implementation notes
 
----
+A wide composition can make the sequence of content ambiguous when it collapses. I checked which heading and action should appear first on a phone.
 
-## Learning Outcomes
+I learned to treat mobile reading order as its own design decision.
 
-Through this project, I strengthened my understanding of:
+## More screenshots
 
-- User-centered design
-- Visual hierarchy
-- Responsive design
-- Design systems
-- Component-based workflows
-- UX problem solving
+![Visionary Labs UI view 2](screenshots/view-1.webp)
 
----
+![Visionary Labs UI view 3](screenshots/view-2.webp)
 
-## Author
+## Deployment
 
-Designed and developed by [Abdur Rahman]
+The Pages workflow publishes from `main`. [View the workflow](.github/workflows/pages.yml).
